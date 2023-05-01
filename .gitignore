@@ -14,8 +14,6 @@ node_modules
 
 # misc
 .DS_Store
-.env
-.env.local
 .env.development.local
 .env.test.local
 .env.production.local
@@ -26,3 +24,4 @@ yarn-error.log*
 frontend/build
 uploads/*png
 uploads/*jpg
+config.bat
